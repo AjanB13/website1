@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computer Academy — Learn Hardware &amp; Software</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- ===== NAVIGATION ===== -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">💻 ComputerAcademy</a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Learn</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="register.html">Register</a></li>
+            </ul>
+            <button class="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Master the World of Computers</h1>
+            <p>Everything a student needs to know about computer hardware, software, and how they work together — all in one place.</p>
+            <div class="hero-buttons">
+                <a href="#hardware" class="btn btn-primary">Explore Hardware</a>
+                <a href="#software" class="btn btn-secondary">Explore Software</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== HARDWARE SECTION ===== -->
+    <section id="hardware" class="section">
+        <div class="container">
+            <h2 class="section-title">🖥️ Computer Hardware</h2>
+            <p class="section-subtitle">Hardware is the physical, touchable parts of a computer — the components you can see and hold.</p>
+
+            <div class="cards-grid">
+
+                <!-- CPU -->
+                <div class="card">
+                    <div class="card-icon">🧠</div>
+                    <h3>CPU — Central Processing Unit</h3>
+                    <p>The <strong>brain</strong> of the computer. It executes instructions, performs calculations, and processes data. Every program you run passes through the CPU.</p>
+                    <ul>
+                        <li><strong>Core:</strong> A single processing unit inside the CPU. Modern CPUs have multiple cores (dual-core, quad-core, octa-core).</li>
+                        <li><strong>Clock Speed:</strong> Measured in GHz — how many cycles per second the CPU can execute.</li>
+                        <li><strong>Cache:</strong> Small, ultra-fast memory built into the CPU (L1, L2, L3).</li>
+                        <li><strong>Popular Brands:</strong> Intel (Core i3, i5, i7, i9) and AMD (Ryzen 3, 5, 7, 9).</li>
+                    </ul>
+                </div>
+
+                <!-- RAM -->
+                <div class="card">
+                    <div class="card-icon">📋</div>
+                    <h3>RAM — Random Access Memory</h3>
+                    <p><strong>Short-term memory</strong> of the computer. It stores data the CPU is actively using so it can be accessed quickly.</p>
+                    <ul>
+                        <li><strong>Volatile:</strong> Data is lost when the computer powers off.</li>
+                        <li><strong>Measured in GB:</strong> Common sizes: 4GB, 8GB, 16GB, 32GB.</li>
+                        <li><strong>Types:</strong> DDR3, DDR4, DDR5 — each generation is faster and more efficient.</li>
+                        <li><strong>Speed:</strong> Higher MHz = faster data transfer.</li>
+                    </ul>
+                </div>
+
+                <!-- Storage -->
+                <div class="card">
+                    <div class="card-icon">💾</div>
+                    <h3>Storage — HDD &amp; SSD</h3>
+                    <p><strong>Long-term memory</strong> — where files, programs, and the operating system are permanently stored.</p>
+                    <ul>
+                        <li><strong>HDD (Hard Disk Drive):</strong> Uses spinning magnetic platters. Cheaper per GB, slower, mechanical.</li>
+                        <li><strong>SSD (Solid State Drive):</strong> Uses flash memory chips. Much faster, silent, more durable, but pricier.</li>
+                        <li><strong>NVMe / M.2:</strong> Ultra-fast SSDs that connect directly via PCIe lanes — up to 7,000 MB/s.</li>
+                    </ul>
+                </div>
+
+                <!-- Motherboard -->
+                <div class="card">
+                    <div class="card-icon">🔌</div>
+                    <h3>Motherboard</h3>
+                    <p>The <strong>main circuit board</strong> that connects every component together. It's the backbone of the computer.</p>
+                    <ul>
+                        <li><strong>Socket:</strong> Where the CPU is installed (e.g., LGA1700 for Intel, AM5 for AMD).</li>
+                        <li><strong>Chipset:</strong> Controls communication between CPU, RAM, storage, and peripherals.</li>
+                        <li><strong>Slots &amp; Ports:</strong> RAM slots, PCIe slots (for GPU), SATA ports, USB headers, M.2 slots.</li>
+                        <li><strong>Form Factors:</strong> ATX, Micro-ATX, Mini-ITX — determines the physical size.</li>
+                    </ul>
+                </div>
+
+                <!-- GPU -->
+                <div class="card">
+                    <div class="card-icon">🎮</div>
+                    <h3>GPU — Graphics Processing Unit</h3>
+                    <p>A specialized processor designed to <strong>render images, video, and animations</strong>. Essential for gaming, 3D modeling, and AI.</p>
+                    <ul>
+                        <li><strong>Integrated GPU:</strong> Built into the CPU — good for basic tasks, power-efficient.</li>
+                        <li><strong>Dedicated GPU:</strong> Separate card (NVIDIA GeForce, AMD Radeon) — high performance for gaming/rendering.</li>
+                        <li><strong>VRAM:</strong> Video memory (4GB, 8GB, 12GB+) — stores textures, frames, and graphics data.</li>
+                    </ul>
+                </div>
+
+                <!-- PSU -->
+                <div class="card">
+                    <div class="card-icon">⚡</div>
+                    <h3>PSU — Power Supply Unit</h3>
+                    <p>Converts wall electricity (AC) into <strong>stable DC power</strong> that computer components can use safely.</p>
+                    <ul>
+                        <li><strong>Wattage:</strong> How much power it can deliver (e.g., 500W, 750W, 1000W).</li>
+                        <li><strong>80 Plus Rating:</strong> Efficiency certification — Bronze, Silver, Gold, Platinum, Titanium.</li>
+                        <li><strong>Modular vs Non-Modular:</strong> Modular PSUs let you detach unused cables for cleaner builds.</li>
+                    </ul>
+                </div>
+
+                <!-- Cooling -->
+                <div class="card">
+                    <div class="card-icon">❄️</div>
+                    <h3>Cooling Systems</h3>
+                    <p>Computers generate <strong>heat</strong> — cooling prevents damage and maintains performance.</p>
+                    <ul>
+                        <li><strong>Air Cooling:</strong> Heatsink + fan — affordable, reliable, most common.</li>
+                        <li><strong>Liquid Cooling (AIO):</strong> Liquid circulates through a radiator — quieter, better for overclocking.</li>
+                        <li><strong>Thermal Paste:</strong> Applied between CPU and cooler to fill microscopic gaps for better heat transfer.</li>
+                    </ul>
+                </div>
+
+                <!-- I/O Devices -->
+                <div class="card">
+                    <div class="card-icon">🖱️</div>
+                    <h3>Input &amp; Output Devices</h3>
+                    <p>How you <strong>interact</strong> with the computer and how it communicates back to you.</p>
+                    <ul>
+                        <li><strong>Input:</strong> Keyboard, mouse, touchpad, microphone, webcam, scanner, stylus.</li>
+                        <li><strong>Output:</strong> Monitor/screen, speakers, headphones, printer, projector.</li>
+                        <li><strong>I/O Ports:</strong> USB-A, USB-C, HDMI, DisplayPort, 3.5mm audio jack, Ethernet (RJ45).</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SOFTWARE SECTION ===== -->
+    <section id="software" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">💿 Computer Software</h2>
+            <p class="section-subtitle">Software is the intangible set of instructions that tells the hardware what to do — the programs and data.</p>
+
+            <div class="cards-grid">
+
+                <!-- Operating System -->
+                <div class="card">
+                    <div class="card-icon">🪟</div>
+                    <h3>Operating System (OS)</h3>
+                    <p>The <strong>master program</strong> that manages all hardware and software. It provides the user interface and allows other programs to run.</p>
+                    <ul>
+                        <li><strong>Windows:</strong> Microsoft's OS — most popular for desktops, great for gaming and office work.</li>
+                        <li><strong>macOS:</strong> Apple's OS — known for design, stability, and creative work.</li>
+                        <li><strong>Linux:</strong> Open-source, free OS — Ubuntu, Fedora, Debian. Powerful for programming and servers.</li>
+                        <li><strong>Key OS functions:</strong> File management, memory management, process scheduling, security, device drivers.</li>
+                    </ul>
+                </div>
+
+                <!-- System Software -->
+                <div class="card">
+                    <div class="card-icon">⚙️</div>
+                    <h3>System Software</h3>
+                    <p>Programs that <strong>manage and maintain</strong> the computer itself — the bridge between hardware and application software.</p>
+                    <ul>
+                        <li><strong>Device Drivers:</strong> Small programs that let the OS communicate with hardware (printer driver, GPU driver).</li>
+                        <li><strong>Firmware / BIOS / UEFI:</strong> Low-level software that starts the computer and initialises hardware.</li>
+                        <li><strong>Utility Software:</strong> Antivirus, disk cleanup, backup tools, file compression (WinRAR, 7-Zip).</li>
+                    </ul>
+                </div>
+
+                <!-- Application Software -->
+                <div class="card">
+                    <div class="card-icon">📱</div>
+                    <h3>Application Software</h3>
+                    <p>Programs designed for <strong>end-users</strong> to perform specific tasks — this is what most people mean by "software."</p>
+                    <ul>
+                        <li><strong>Productivity:</strong> Word processors (Microsoft Word), spreadsheets (Excel), presentations (PowerPoint).</li>
+                        <li><strong>Web Browsers:</strong> Chrome, Firefox, Edge, Safari — for accessing the internet.</li>
+                        <li><strong>Creative:</strong> Photoshop, Premiere Pro, Blender, Audacity.</li>
+                        <li><strong>Communication:</strong> Zoom, Slack, Discord, email clients.</li>
+                    </ul>
+                </div>
+
+                <!-- Programming -->
+                <div class="card">
+                    <div class="card-icon">👨‍💻</div>
+                    <h3>Programming &amp; Development</h3>
+                    <p>Tools used to <strong>create software</strong> itself — writing, testing, and debugging code.</p>
+                    <ul>
+                        <li><strong>Languages:</strong> Python, JavaScript, Java, C++, HTML/CSS, SQL.</li>
+                        <li><strong>IDEs:</strong> VS Code, IntelliJ, PyCharm — editors with built-in tools for coding.</li>
+                        <li><strong>Version Control:</strong> Git &amp; GitHub — track changes and collaborate on code.</li>
+                        <li><strong>Compilers &amp; Interpreters:</strong> Translate human-readable code into machine instructions.</li>
+                    </ul>
+                </div>
+
+                <!-- Networking Software -->
+                <div class="card">
+                    <div class="card-icon">🌐</div>
+                    <h3>Networking &amp; Internet</h3>
+                    <p>Software and protocols that <strong>connect computers</strong> together across the globe.</p>
+                    <ul>
+                        <li><strong>TCP/IP:</strong> The fundamental protocol suite of the internet — how data packets travel.</li>
+                        <li><strong>DNS:</strong> Domain Name System — translates domain names (google.com) to IP addresses.</li>
+                        <li><strong>HTTP/HTTPS:</strong> Protocol for web browsing — HTTPS encrypts data for security.</li>
+                        <li><strong>Firewall:</strong> Software that monitors and controls network traffic to protect against threats.</li>
+                    </ul>
+                </div>
+
+                <!-- Security -->
+                <div class="card">
+                    <div class="card-icon">🔒</div>
+                    <h3>Security Software</h3>
+                    <p>Protects your computer from <strong>malware, viruses, hacking, and data theft</strong>.</p>
+                    <ul>
+                        <li><strong>Antivirus:</strong> Detects and removes viruses, trojans, worms (Windows Defender, Bitdefender).</li>
+                        <li><strong>Anti-Malware:</strong> Broader protection against spyware, ransomware, adware (Malwarebytes).</li>
+                        <li><strong>VPN:</strong> Virtual Private Network — encrypts your internet connection for privacy.</li>
+                        <li><strong>Password Managers:</strong> Store and generate strong passwords securely.</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== HOW IT WORKS ===== -->
+    <section id="how-it-works" class="section">
+        <div class="container">
+            <h2 class="section-title">🔄 How Hardware &amp; Software Work Together</h2>
+            <div class="workflow">
+                <div class="workflow-step">
+                    <div class="step-number">1</div>
+                    <h4>User Input</h4>
+                    <p>You click or type → signals travel through I/O devices.</p>
+                </div>
+                <div class="workflow-arrow">→</div>
+                <div class="workflow-step">
+                    <div class="step-number">2</div>
+                    <h4>OS Interprets</h4>
+                    <p>The operating system figures out what program needs the input.</p>
+                </div>
+                <div class="workflow-arrow">→</div>
+                <div class="workflow-step">
+                    <div class="step-number">3</div>
+                    <h4>Software Processes</h4>
+                    <p>The application runs code, making requests to the OS.</p>
+                </div>
+                <div class="workflow-arrow">→</div>
+                <div class="workflow-step">
+                    <div class="step-number">4</div>
+                    <h4>CPU Executes</h4>
+                    <p>The CPU fetches, decodes, and executes instructions.</p>
+                </div>
+                <div class="workflow-arrow">→</div>
+                <div class="workflow-step">
+                    <div class="step-number">5</div>
+                    <h4>RAM Stores</h4>
+                    <p>Active data is held in RAM for fast access.</p>
+                </div>
+                <div class="workflow-arrow">→</div>
+                <div class="workflow-step">
+                    <div class="step-number">6</div>
+                    <h4>Output Delivered</h4>
+                    <p>Result is displayed on your screen or played through speakers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== KEY TERMS GLOSSARY ===== -->
+    <section id="glossary" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">📚 Key Terms Every Student Should Know</h2>
+            <div class="glossary-grid">
+                <div class="glossary-item">
+                    <strong>BIOS / UEFI</strong> — Firmware that initialises hardware during boot and loads the OS.
+                </div>
+                <div class="glossary-item">
+                    <strong>Boot Process</strong> — The sequence: Power → POST → BIOS/UEFI → Bootloader → OS loads.
+                </div>
+                <div class="glossary-item">
+                    <strong>Bus</strong> — A communication pathway that transfers data between components (e.g., PCIe bus).
+                </div>
+                <div class="glossary-item">
+                    <strong>Cache</strong> — Small, high-speed memory that stores frequently used data close to the CPU.
+                </div>
+                <div class="glossary-item">
+                    <strong>Driver</strong> — Software that lets the OS communicate with a hardware device.
+                </div>
+                <div class="glossary-item">
+                    <strong>File System</strong> — How data is organised on storage (NTFS, FAT32, ext4, APFS).
+                </div>
+                <div class="glossary-item">
+                    <strong>GUI (Graphical User Interface)</strong> — Visual way to interact with a computer using windows, icons, and menus.
+                </div>
+                <div class="glossary-item">
+                    <strong>Kernel</strong> — The core of an OS — manages CPU, memory, and hardware at the lowest level.
+                </div>
+                <div class="glossary-item">
+                    <strong>Open Source</strong> — Software whose source code is freely available to view, modify, and share.
+                </div>
+                <div class="glossary-item">
+                    <strong>Overclocking</strong> — Running a component (CPU/GPU/RAM) faster than its rated speed for more performance.
+                </div>
+                <div class="glossary-item">
+                    <strong>Partition</strong> — A logical division of a storage drive — like splitting one drive into multiple virtual drives.
+                </div>
+                <div class="glossary-item">
+                    <strong>Virtual Memory</strong> — When the OS uses storage space as extra "RAM" when physical RAM is full.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="cta">
+        <div class="container">
+            <h2>Ready to Start Learning?</h2>
+            <p>Create a free account to track your progress, take quizzes, and earn badges as you master computer science!</p>
+            <div class="hero-buttons">
+                <a href="register.html" class="btn btn-primary">Create Free Account</a>
+                <a href="login.html" class="btn btn-outline">Already a Student? Log In</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h4>💻 ComputerAcademy</h4>
+                <p>Free computer education for students everywhere.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Topics</h4>
+                <a href="#hardware">Hardware</a>
+                <a href="#software">Software</a>
+                <a href="#how-it-works">How It Works</a>
+                <a href="#glossary">Glossary</a>
+            </div>
+            <div class="footer-col">
+                <h4>Account</h4>
+                <a href="register.html">Register</a>
+                <a href="login.html">Login</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 ComputerAcademy. Built for students.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
